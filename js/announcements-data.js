@@ -2,7 +2,7 @@ const announcementsData = [
     {
         id: "special-meeting-brother-bor",
         title: "2026 Winter Pursuit Meetings/ 联合追求聚会",
-        date: "Date/日期: 12/11/2025 - 12/13/2026",
+        date: "Date/日期: 12/11/2026 - 12/13/2026",
         shortDescription: "We will have combined meetings with Christian Church of Clarksburg, sermon by Brother Sunshine Bor. <br> 我们将与科堡基督教会举行联合聚会， 柏盛享弟兄讲道。",
 
         fullDescription1: `
